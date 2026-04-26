@@ -1,0 +1,53 @@
+{
+  "request_type": "city",
+  "query": "нью-йорк",
+  "city": "Нью-Йорк",
+  "lat": 40.7127281,
+  "lon": -74.0060152,
+  "fetched_at": "2026-04-26T11:49:36.273424+00:00",
+  "weather": {
+    "coord": {
+      "lon": -74.006,
+      "lat": 40.7127
+    },
+    "weather": [
+      {
+        "id": 804,
+        "main": "Clouds",
+        "description": "пасмурно",
+        "icon": "04d"
+      }
+    ],
+    "base": "stations",
+    "main": {
+      "temp": 6.02,
+      "feels_like": 2.55,
+      "temp_min": 4.97,
+      "temp_max": 6.79,
+      "pressure": 1019,
+      "humidity": 89,
+      "sea_level": 1019,
+      "grnd_level": 1017
+    },
+    "visibility": 10000,
+    "wind": {
+      "speed": 5.14,
+      "deg": 30
+    },
+    "clouds": {
+      "all": 100
+    },
+    "dt": 1777204060,
+    "sys": {
+      "type": 2,
+      "id": 2008776,
+      "country": "US",
+      "sunrise": 1777197669,
+      "sunset": 1777247171
+    },
+    "timezone": -14400,
+    "id": 5128581,
+    "name": "Нью-Йорк",
+    "cod": 200
+  }
+}
